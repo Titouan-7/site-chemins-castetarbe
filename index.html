@@ -638,8 +638,8 @@
         <div class="events__grid">
 
           <article class="trail-card event-card reveal">
-            <span class="trail-card__badge trail-card__badge--past">Événement passé</span>
             <div class="trail-card__body">
+              <span class="trail-card__badge trail-card__badge--past">Événement passé</span>
               <h3 class="trail-card__title">Trail / Marche « La Castétarbaise »</h3>
               <time class="event-card__date" datetime="2026-09-13">
                 Dimanche 13 septembre 2026 — Salle Piquemal, Castétarbe / Orthez
@@ -692,7 +692,7 @@
     </section>
 
     <!-- ============================================================
-         SECTION 6 — CONTACT : formulaire + email de l'association
+         SECTION 6 — CONTACT : email de l'association
          ============================================================ -->
     <section class="section contact" id="contact">
       <div class="container contact__grid">
@@ -714,36 +714,13 @@
           </a>
         </header>
 
-        <!-- Formulaire — envoi via Formspree (configurez FORMSPREE_ID dans js/main.js) -->
-        <form
-          class="contact__form reveal"
-          id="contact-form"
-          action="#"
-          method="POST"
-          novalidate
-        >
-          <input type="hidden" name="_subject" value="Nouveau message depuis le site Au bout du chemin">
-          <div class="form-honeypot" aria-hidden="true">
-            <label for="website">Ne pas remplir ce champ</label>
-            <input type="text" id="website" name="_gotcha" tabindex="-1" autocomplete="off">
-          </div>
-          <div class="form-group">
-            <label for="name">Nom</label>
-            <input type="text" id="name" name="name" placeholder="Votre nom" required>
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Votre message…" required></textarea>
-          </div>
-          <!-- Zone de retour utilisateur (succès / erreur) -->
-          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
-          <button type="submit" class="btn btn--primary btn--full">Envoyer le message</button>
-          <p class="form-privacy">Les informations saisies servent uniquement à répondre à votre message et ne sont pas conservées.</p>
-        </form>
+        <!-- Bouton e-mail -->
+        <div class="contact__card reveal">
+          <p class="contact__card-text">
+            Le bouton ouvre votre messagerie : il ne reste plus qu'à écrire votre message.
+          </p>
+          <a href="mailto:foyercastetarbe@gmail.com?subject=Message%20depuis%20le%20site%20Au%20bout%20du%20chemin" class="btn btn--primary btn--full">Nous écrire</a>
+        </div>
 
       </div>
     </section>
@@ -777,7 +754,7 @@
     </div>
   </footer>
 
-  <!-- Script principal : menu mobile, scroll reveal, formulaire -->
+  <!-- Script principal : menu mobile, scroll reveal, lightbox -->
   <!-- Modale fiche sentier (contenu injecté par trails.js) -->
   <div class="trail-modal" id="trail-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="trail-modal-title">
     <div class="trail-modal__backdrop" id="trail-modal-backdrop"></div>

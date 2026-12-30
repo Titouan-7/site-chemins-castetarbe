@@ -4,7 +4,7 @@ Site vitrine de l'association **Au bout du chemin** (entretien et promotion des 
 
 ## Mise en ligne
 
-1. Renseigner les placeholders dans `index.html` (commentaire `SITE_URL`), `js/main.js` (`FORMSPREE_ID`) et `mentions-legales.html`.
+1. Renseigner les placeholders dans `index.html` (commentaire `SITE_URL`) et `mentions-legales.html`.
 2. Pousser le dossier sur GitHub et connecter le dépôt à **Netlify** (dossier racine = `.`, pas de commande de build).
 3. Chaque `git push` sur la branche principale déclenche un déploiement automatique.
 
