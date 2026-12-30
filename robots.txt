@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mon-domaine.fr/sitemap.xml
+Sitemap: https://lescheminsdecastetarbe.fr/sitemap.xml

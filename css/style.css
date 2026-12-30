@@ -632,6 +632,7 @@ ul {
 .trail-card__badge--hard   { background: var(--badge-hard); }
 .trail-card__badge--chantier { background: var(--badge-chantier); }
 .trail-card__badge--upcoming { background: var(--color-green); }
+.trail-card__badge--past { background: var(--color-text-muted); }
 
 .trail-card__body {
   padding: var(--space-md);
